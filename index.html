@@ -243,7 +243,9 @@ h1 {
 //const targetTimeUTC = Date.now() + 15 * 1000;
 
 // REAL COUNTDOWN EXAMPLE (January 1, 2027 at midnight in UTC+8 / Manila).
-const targetTimeUTC = Date.UTC(2027, 0, 1, 0, 0, 0);
+// const targetTimeUTC = Date.UTC(2027, 0, 1, 0, 0, 0);
+const targetTimeUTC = new Date("2027-01-01T00:00:00+08:00").getTime(); //corrected time
+
 
 // Cache the page elements that the countdown and video sequence will update.
 const countdownEl = document.getElementById("countdown");
